@@ -1,0 +1,44 @@
+:root {
+  --bg: #fff; --panel: #f4f5f9; --line: #dfe3ec; --ink: #0e1220; --text: #1f2433;
+  --muted: #5d647b; --accent: #3b5bfd;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a0c14; --panel: #141826; --line: #2a3147; --ink: #f3f5fb; --text: #dce0eb;
+    --muted: #9aa1b8; --accent: #8a9cff;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 1.0625rem/1.6 system-ui, "Segoe UI", Roboto, sans-serif;
+}
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; padding-top: 1.5rem; }
+header a { color: var(--ink); font-weight: 600; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+nav a { font-weight: 400; }
+main { padding-top: 3.5rem; padding-bottom: 3rem; }
+h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
+h1 { font-size: 2.5rem; letter-spacing: -.02em; margin: 0 0 1rem; }
+h2 { font-size: 1.5rem; margin: 3.5rem 0 .75rem; }
+h3 { font-size: 1.0625rem; margin: 1.5rem 0 .25rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.muted { color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.card { background: var(--panel); border-radius: 12px; padding: 1.5rem; }
+.card p { margin: 0; }
+.card .word { color: var(--ink); font-size: 2.75rem; font-weight: 700; line-height: 1.3; }
+.app { display: flex; align-items: center; gap: .75rem; }
+.app img { border-radius: 11px; }
+.links { list-style: none; padding: 0; border-top: 1px solid var(--line); }
+.links li { margin: 0; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+.links span { color: var(--muted); display: block; }
+footer { border-top: 1px solid var(--line); padding-top: 1.25rem; padding-bottom: 2.5rem; }
+footer nav { gap: .5rem 1.5rem; }
+.policy h2 { font-size: 1.25rem; margin-top: 2.25rem; }
